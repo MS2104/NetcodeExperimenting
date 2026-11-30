@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b4c7519ec9d512489c3a2cd58956438, type: 3}
+  m_Name: AK47
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: AK47
+  damage: 20
+  fireRate: 15
+  maxAmmo: 30
+  reloadTime: 2
+  headshotMultiplier: 2
+  weaponPrefab: {fileID: 4746968533236956223, guid: dc719387169fd404b964c409d23f3eef, type: 3}
+  projectilePrefab: {fileID: 0}
+  range: 100
+  hitLayers:
+    serializedVersion: 2
+    m_Bits: 51
+  muzzleFlashPrefab: {fileID: 0}
+  impactPrefab: {fileID: 0}
+  weaponType: 0

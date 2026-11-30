@@ -1,0 +1,4 @@
+{
+    "server": "ubuntu@YOUR.SERVER.IP.HERE",
+    "keyFile": "a key.pem"
+}

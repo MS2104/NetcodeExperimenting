@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 298861b899d42fb419af5e9ba9fa1839
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - orientation: {instanceID: 0}
+  - cameraTransform: {instanceID: 0}
+  - inputActionAsset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
